@@ -13,7 +13,8 @@ let halaman = 1;
 let daftar = [];
 
 api.get('/options').then(({ data }) => {
-  filterRasa.innerHTML = [{ id: '', label: 'Semua' }, ...data.rasa].map((r) => `
+  // Pilihan rasa sama dengan halaman Rekomendasi (tanpa "Lembut / gurih")
+  filterRasa.innerHTML = [{ id: '', label: 'Semua' }, ...data.rasa.filter((o) => o.id !== 'Creamy')].map((r) => `
     <input type="radio" class="btn-check" name="rasa" id="r-${r.id || 'semua'}" value="${r.id}" ${r.id ? '' : 'checked'}>
     <label class="btn btn-chip" for="r-${r.id || 'semua'}">${esc(r.label)}</label>`).join('');
 });
@@ -61,7 +62,7 @@ grid.addEventListener('click', async (e) => {
   document.getElementById('d-alt').href = `/alternatif.html?buah=${encodeURIComponent(d.id)}`;
   const akg = Object.entries(d.akg).map(([v, p]) => `${v} ${Math.round(p)}%`).join(' · ');
   const baris = [['Harga', `${rupiah(d.harga_per_kg)}/kg`],
-    ...(d.produk_toko.length ? [['Produk di toko', d.produk_toko.map((p) => `${p.nama} — ${rupiah(p.harga)}/${p.satuan}`)]] : []), ['Kalori', `${d.kalori} kkal`], ['Gula', `${angka(d.gula)} g`],
+    ['Kalori', `${d.kalori} kkal`], ['Gula', `${angka(d.gula)} g`],
     ['Serat', `${angka(d.serat)} g`], ['Kadar air', `${angka(d.air)}%`], ['%AKG vitamin', akg],
     ['Vitamin dominan', d.vitamin_dominan], ['Prediksi model', 'memuat…']];
   const list = document.getElementById('d-list');

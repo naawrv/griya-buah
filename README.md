@@ -59,7 +59,7 @@ Mockup desain (Figma, versi desktop dan ponsel) dibuat untuk mendokumentasikan t
 
 Harga buah diambil dari `data/harga_toko.xlsx`, yaitu daftar harga menu toko Griya Buah. Kolom **Buah di Dataset** menghubungkan produk toko dengan nama buah di dataset.
 - Harga per kg = Harga ÷ Berat. Jika satu buah punya beberapa produk, yang dipakai adalah harga per kg **termurah**.
-- Produk tanpa berat (dijual per pack) tetap tampil di detail katalog, tetapi tidak dipakai untuk menghitung harga per kg.
+- Produk tanpa berat (dijual per pack) tidak dipakai untuk menghitung harga per kg.
 - Buah yang tidak ada di daftar memakai harga dari dataset. Di website harga ditampilkan tanpa label sumber; sumbernya tetap tercatat di field `sumber_harga` pada respons API.
 - Untuk mengubah harga, cukup edit Excel-nya lalu nyalakan ulang ml-service. Endpoint `/api/v1/health` menampilkan jumlah buah yang memakai harga toko.
 
