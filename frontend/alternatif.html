@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alternatif Lebih Murah — Griya Buah</title>
+  <meta name="description" content="Cari buah dengan gizi mirip yang lebih murah.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top gb-nav">
+  <div class="container-xl">
+    <a class="navbar-brand" href="/index.html"><b>Griya Buah</b><small>Buah segar &amp; parcel · Bintara</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Buka menu">
+      <i class="bi bi-list fs-4" aria-hidden="true"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="/index.html">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link" href="/rekomendasi.html">Rekomendasi</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="/alternatif.html">Alternatif Murah</a></li>
+        <li class="nav-item"><a class="nav-link" href="/katalog.html">Katalog</a></li>
+        <li class="nav-item"><a class="nav-link" href="/cara-pakai.html">Cara Pakai</a></li>
+        <li class="nav-item"><a class="nav-link" href="/tentang.html">Tentang</a></li>
+      </ul>
+      <a class="btn btn-gb ms-lg-3" href="/rekomendasi.html">Cari Rekomendasi</a>
+    </div>
+  </div>
+</nav>
+
+<main class="container-xl" style="padding-block: 64px 96px">
+  <span class="eyebrow">Fitur 2 · Alternatif lebih murah</span>
+  <h1 class="h1-gb mt-2">Gizi mirip, harga lebih hemat</h1>
+  <p class="lead-gb mt-3">Pilih buah yang kamu inginkan, lalu temukan pilihan lain dengan kandungan gizi yang mirip namun harganya lebih terjangkau.</p>
+
+  <form class="form-card mt-4" id="form" novalidate>
+    <div class="row g-3 align-items-end">
+      <div class="col-md-8"><label class="form-label" for="buah">Buah yang ingin diganti</label>
+        <select class="form-select" id="buah" name="buah" required><option value="">Pilih buah…</option></select></div>
+      <div class="col-md-4"><button class="btn btn-gb w-100 text-nowrap" type="submit">Cari yang Lebih Murah</button></div>
+    </div>
+  </form>
+
+  <div class="d-grid gap-3 mt-4">
+    <div class="alert status alert-light" id="status" role="status" aria-live="polite"><i class="bi bi-info-circle"></i><span>Pilih buah, lalu tekan Cari yang Lebih Murah.</span></div>
+    <div class="card asal" id="asal" hidden></div>
+    <div class="card penjelasan" id="penjelasan" hidden></div>
+    <div class="row g-3" id="hasil"></div>
+  </div>
+</main>
+
+<footer class="footer-gb">
+  <div class="container-xl d-flex justify-content-between flex-wrap gap-3">
+    <span>© 2026 Griya Buah · Bintara, Bekasi</span>
+    <span>Prototype Capstone Asah 2026 · Tim A26-CS101</span>
+  </div>
+</footer>
+<script type="module" src="/src/alternatif.js"></script>
+</body>
+</html>

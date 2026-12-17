@@ -1,0 +1,7 @@
+,F1 macro (utama),balanced accuracy,accuracy,peringkat,catatan
+Aturan %AKG (tanpa ML),0.988,0.984,0.992,1,
+Decision Tree (bawaan),0.871,0.884,0.921,2,model final
+Random Forest (bawaan),0.864,0.835,0.933,3,
+Decision Tree (disetel),0.851,0.87,0.906,4,
+Random Forest (disetel),0.558,0.555,0.871,5,
+Baseline (selalu tebak C),0.135,0.167,0.678,6,

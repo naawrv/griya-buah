@@ -1,0 +1,15 @@
+# Model dilatih dengan scikit-learn 1.6.1 (lihat model/meta.json). Versi yang lebih baru tetap dipakai
+# supaya bisa di-install di Python terbaru; hasil prediksi 60 buah sudah dicek sama persis.
+scikit-learn>=1.6.1
+pandas>=2.2.3
+numpy>=2.0
+joblib>=1.4
+# API
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+# Gemini (penjelasan & chatbot)
+google-genai
+# Membaca daftar harga toko (data/harga_toko.xlsx)
+openpyxl

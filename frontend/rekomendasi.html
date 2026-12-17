@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rekomendasi Buah — Griya Buah</title>
+  <meta name="description" content="Rekomendasi buah berdasarkan vitamin dan budget.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top gb-nav">
+  <div class="container-xl">
+    <a class="navbar-brand" href="/index.html"><b>Griya Buah</b><small>Buah segar &amp; parcel · Bintara</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Buka menu">
+      <i class="bi bi-list fs-4" aria-hidden="true"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="/index.html">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="/rekomendasi.html">Rekomendasi</a></li>
+        <li class="nav-item"><a class="nav-link" href="/alternatif.html">Alternatif Murah</a></li>
+        <li class="nav-item"><a class="nav-link" href="/katalog.html">Katalog</a></li>
+        <li class="nav-item"><a class="nav-link" href="/cara-pakai.html">Cara Pakai</a></li>
+        <li class="nav-item"><a class="nav-link" href="/tentang.html">Tentang</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="container-xl" style="padding-block: 64px 96px">
+  <span class="eyebrow">Fitur 1 · Rekomendasi</span>
+  <h1 class="h1-gb mt-2">Cari buah sesuai vitamin &amp; budget</h1>
+  <p class="lead-gb mt-3">Pilih vitamin yang kamu butuhkan dan sesuaikan dengan budget. Tambahkan rasa, kebutuhan, atau tingkat kematangan agar hasilnya lebih pas, lalu buah dengan kandungan vitamin tertinggi akan tampil paling atas.</p>
+
+  <div class="row g-4 g-xl-5 mt-2 align-items-start">
+    <div class="col-lg-5">
+      <form class="form-card d-grid gap-4" id="form" novalidate>
+        <fieldset><legend>Rasa yang disukai</legend><div class="d-flex flex-wrap gap-2 mt-2" id="rasa"></div></fieldset>
+        <fieldset><legend>Kebutuhan</legend><p class="small text-muted-gb mb-2">Pilih satu saja, atau kosongkan</p><div class="d-flex flex-wrap gap-2" id="kebutuhan"></div></fieldset>
+        <fieldset><legend>Vitamin dominan</legend><div class="d-flex flex-wrap gap-2 mt-2" id="vitamin"></div></fieldset>
+        <div class="row g-3">
+          <div class="col-12"><label class="form-label" for="f-kematangan">Kematangan</label><select class="form-select" id="f-kematangan" name="kematangan"><option value="">Semua</option></select></div>
+        </div>
+        <div>
+          <label class="form-label" for="harga">Batas harga per kg</label>
+          <div class="input-group harga-input">
+            <span class="input-group-text">Rp</span>
+            <input type="text" class="form-control" id="harga" name="harga_maks" inputmode="numeric" autocomplete="off" value="35.000" aria-describedby="harga-info">
+            <button class="btn" type="button" data-ubah="-5000" aria-label="Kurangi Rp5.000"><i class="bi bi-dash-lg"></i></button>
+            <button class="btn" type="button" data-ubah="5000" aria-label="Tambah Rp5.000"><i class="bi bi-plus-lg"></i></button>
+          </div>
+          <div class="small text-muted-gb mt-2" id="harga-info">Harga buah di toko mulai dari Rp20.000/kg</div>
+        </div>
+        <div class="d-flex gap-2">
+          <button class="btn btn-gb flex-grow-1 text-nowrap" type="submit">Cari Rekomendasi</button>
+          <button class="btn btn-gb-outline" type="reset">Reset</button>
+        </div>
+      </form>
+    </div>
+    <section class="col-lg-7 d-grid gap-3" aria-label="Hasil rekomendasi">
+      <div class="alert status alert-light" id="status" role="status" aria-live="polite"><i class="bi bi-info-circle"></i><span>Pilih preferensi dan batas harga, lalu tekan Cari Rekomendasi.</span></div>
+      <div id="saran" class="d-flex flex-wrap gap-2" hidden></div>
+      <div class="card penjelasan" id="penjelasan" hidden></div>
+      <div class="d-grid gap-3" id="hasil"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer-gb">
+  <div class="container-xl d-flex justify-content-between flex-wrap gap-3">
+    <span>© 2026 Griya Buah · Bintara, Bekasi</span>
+    <span>Prototype Capstone Asah 2026 · Tim A26-CS101</span>
+  </div>
+</footer>
+<script type="module" src="/src/rekomendasi.js"></script>
+</body>
+</html>

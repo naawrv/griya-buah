@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katalog Buah — Griya Buah</title>
+  <meta name="description" content="Katalog buah Griya Buah beserta gizi dan harganya.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top gb-nav">
+  <div class="container-xl">
+    <a class="navbar-brand" href="/index.html"><b>Griya Buah</b><small>Buah segar &amp; parcel · Bintara</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Buka menu">
+      <i class="bi bi-list fs-4" aria-hidden="true"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="/index.html">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link" href="/rekomendasi.html">Rekomendasi</a></li>
+        <li class="nav-item"><a class="nav-link" href="/alternatif.html">Alternatif Murah</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="/katalog.html">Katalog</a></li>
+        <li class="nav-item"><a class="nav-link" href="/cara-pakai.html">Cara Pakai</a></li>
+        <li class="nav-item"><a class="nav-link" href="/tentang.html">Tentang</a></li>
+      </ul>
+      <a class="btn btn-gb ms-lg-3" href="/rekomendasi.html">Cari Rekomendasi</a>
+    </div>
+  </div>
+</nav>
+<section class="container-xl anim" style="padding-top: 64px">
+  <span class="eyebrow">Katalog</span>
+  <h1 class="h1-gb mt-2">Katalog buah</h1>
+  <p class="lead-gb mt-3 mb-0">Kenali setiap buah lebih dekat, mulai dari harga, kandungan vitamin, kalori, hingga rasanya. Klik kartu untuk melihat detail lengkap.</p>
+</section>
+
+<section class="container-xl" style="padding-block: 32px 96px">
+  <div class="row g-3 align-items-center">
+    <div class="col-md-7 col-lg-8">
+      <div class="input-group search-gb">
+        <span class="input-group-text"><i class="bi bi-search" aria-hidden="true"></i></span>
+        <input type="search" class="form-control" id="q" placeholder="Cari nama buah…" aria-label="Cari buah">
+      </div>
+    </div>
+    <div class="col-md-5 col-lg-4"><select class="form-select select-pill" id="urut" aria-label="Urutkan">
+      <option value="nama">Urut: Nama A–Z</option><option value="harga">Harga termurah</option><option value="vitamin_c">Vitamin C tertinggi</option>
+      <option value="kalori">Kalori terendah</option><option value="serat">Serat tertinggi</option>
+    </select></div>
+  </div>
+  <div class="d-flex flex-wrap gap-2 mt-3" id="filter-rasa" role="group" aria-label="Filter rasa"></div>
+  <div class="alert status mt-4" id="status" role="status" aria-live="polite" hidden></div>
+  <div class="row g-4 mt-1" id="grid"></div>
+  <nav class="mt-4" aria-label="Halaman katalog"><ul class="pagination mb-0" id="halaman"></ul></nav>
+</section>
+
+<div class="modal fade" id="detail" tabindex="-1" aria-labelledby="d-nama" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0 pb-0 align-items-start">
+        <div><h2 class="h2-gb mb-0" id="d-nama" style="font-size: 32px"></h2><p class="text-muted-gb mb-0" id="d-sub"></p></div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup detail"></button>
+      </div>
+      <div class="modal-body">
+        <dl class="dl-gb" id="d-list"></dl>
+        <p class="small text-muted-gb mt-3 mb-0">Nilai per 100 g buah matang. %AKG = persen acuan kecukupan gizi harian orang dewasa.</p>
+      </div>
+      <div class="modal-footer border-0 pt-0 justify-content-start">
+        <a class="btn btn-gb-outline" id="d-alt" href="/alternatif.html" style="min-height: 44px">Cari alternatif lebih murah</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer-gb">
+  <div class="container-xl d-flex justify-content-between flex-wrap gap-3">
+    <span>© 2026 Griya Buah · Bintara, Bekasi</span>
+    <span>Prototype Capstone Asah 2026 · Tim A26-CS101</span>
+  </div>
+</footer>
+<script type="module" src="/src/katalog.js"></script>
+</body>
+</html>

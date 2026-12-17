@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cara Pakai — Griya Buah</title>
+  <meta name="description" content="Panduan memakai sistem rekomendasi buah Griya Buah.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top gb-nav">
+  <div class="container-xl">
+    <a class="navbar-brand" href="/index.html"><b>Griya Buah</b><small>Buah segar &amp; parcel · Bintara</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Buka menu">
+      <i class="bi bi-list fs-4" aria-hidden="true"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="/index.html">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link" href="/rekomendasi.html">Rekomendasi</a></li>
+        <li class="nav-item"><a class="nav-link" href="/alternatif.html">Alternatif Murah</a></li>
+        <li class="nav-item"><a class="nav-link" href="/katalog.html">Katalog</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="/cara-pakai.html">Cara Pakai</a></li>
+        <li class="nav-item"><a class="nav-link" href="/tentang.html">Tentang</a></li>
+      </ul>
+      <a class="btn btn-gb ms-lg-3" href="/rekomendasi.html">Cari Rekomendasi</a>
+    </div>
+  </div>
+</nav>
+<section class="container-xl anim" style="padding-top: 64px">
+  <span class="eyebrow">Panduan</span>
+  <h1 class="h1-gb mt-2">Cara pakai</h1>
+  <p class="lead-gb mt-3 mb-0">Tanpa daftar akun, bisa dibuka dari laptop maupun ponsel.</p>
+</section>
+
+<section class="container-xl" style="padding-block: 40px 72px">
+  <div class="row g-5">
+    <div class="col-md-4"><div class="step-plain"><div class="big">1</div><h3>Pilih vitamin &amp; budget</h3><p>Buka halaman <b>Rekomendasi</b>, pilih vitamin, lalu geser batas harga per kg.</p></div></div>
+    <div class="col-md-4"><div class="step-plain"><div class="big">2</div><h3>Tekan Cari Rekomendasi</h3><p>Buah yang paling banyak mengandung vitamin pilihanmu tampil paling atas, lengkap dengan harga dan alasannya. Jika belum ada buah yang cocok, akan muncul tombol untuk mencoba vitamin lain atau melepas pilihan.</p></div></div>
+    <div class="col-md-4"><div class="step-plain"><div class="big">3</div><h3>Cari yang lebih murah</h3><p>Tekan <b>Cari yang lebih murah</b> pada hasil, atau buka halaman <b>Alternatif Murah</b> dan pilih buah.</p></div></div>
+  </div>
+</section>
+
+<section class="bg-soft section">
+  <div class="container-xl">
+    <h2 class="h2-gb">Arti setiap istilah</h2>
+    <div class="row gx-5 mt-3">
+      <div class="col-md-6 arti">
+        <div><b>Vitamin</b><span>C, A, K, E, B6, atau B9 (folat). Pilih satu vitamin yang paling dibutuhkan.</span></div>
+        <div><b>Batas harga</b><span>Harga maksimal per kg. Hanya buah dengan harga di bawah batas ini yang ditampilkan.</span></div>
+        <div><b>Harga per kg</b><span>Diambil dari daftar harga Griya Buah, dihitung per kg (harga ÷ berat) dan dipilih yang termurah. Buah yang belum ada di daftar memakai harga dari data buah. Produk yang dijual per pack ditampilkan di detail katalog.</span></div>
+        <div><b>%AKG</b><span>Persen Angka Kecukupan Gizi harian orang dewasa yang dipenuhi 100 g buah. Buah ditampilkan jika minimal 10%.</span></div>
+        <div><b>Saran vitamin lain</b><span>Jika tidak ada hasil, sistem menyarankan vitamin lain yang ada buahnya dalam budgetmu.</span></div>
+      </div>
+      <div class="col-md-6 arti">
+        <div><b>Alternatif lebih murah</b><span>Buah lain yang gizinya mirip dan harganya minimal 5% lebih murah.</span></div>
+        <div><b>Kemiripan gizi</b><span>Seberapa mirip profil gizi dua buah (kalori, gula, serat, vitamin, mineral). Semakin tinggi semakin mirip.</span></div>
+        <div><b>Hemat</b><span>Selisih harga per kg dibanding buah asal, dalam persen.</span></div>
+        <div><b>Penjelasan</b><span>Ringkasan hasil dalam bahasa sehari-hari, dibuat AI (Gemini) atau otomatis bila AI tidak aktif.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container-xl section">
+  <h2 class="h2-gb">Tanda status</h2>
+  <p class="text-muted-gb mt-2">Muncul di atas hasil agar kamu selalu tahu apa yang sedang terjadi.</p>
+  <div class="row g-3 mt-2">
+    <div class="col-sm-6 col-lg-3"><div class="alert status alert-light h-100"><span class="spinner-border spinner-border-sm" aria-hidden="true"></span><span>Sedang memproses</span></div></div>
+    <div class="col-sm-6 col-lg-3"><div class="alert status alert-success h-100"><i class="bi bi-check-circle-fill"></i><span>Berhasil, buah ditemukan</span></div></div>
+    <div class="col-sm-6 col-lg-3"><div class="alert status alert-danger h-100"><i class="bi bi-x-circle-fill"></i><span>Pilihan belum diisi / gagal</span></div></div>
+    <div class="col-sm-6 col-lg-3"><div class="alert status alert-warning h-100"><i class="bi bi-exclamation-circle-fill"></i><span>Belum ada yang cocok</span></div></div>
+  </div>
+  <div class="cta-gb d-flex justify-content-between align-items-center flex-wrap gap-3 mt-5">
+    <div><b>Siap mencoba?</b><span>Pilih vitamin dan budgetmu.</span></div>
+    <a class="btn btn-gold" href="/rekomendasi.html">Cari Rekomendasi</a>
+  </div>
+</section>
+
+<footer class="footer-gb">
+  <div class="container-xl d-flex justify-content-between flex-wrap gap-3">
+    <span>© 2026 Griya Buah · Bintara, Bekasi</span>
+    <span>Prototype Capstone Asah 2026 · Tim A26-CS101</span>
+  </div>
+</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

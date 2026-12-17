@@ -1,0 +1,38 @@
+{
+  "model": "DecisionTreeClassifier (vitamin dominan; fitur akg+share); rekomendasi memakai aturan %AKG",
+  "model_nama": "DT bawaan (class_weight terpilih)",
+  "versions": {
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "joblib": "1.6.0"
+  },
+  "modul_versi": "3.0",
+  "akurasi_utama": 0.9212,
+  "f1_macro_model": 0.8709,
+  "akurasi_baseline": 0.6782,
+  "akurasi_aturan": 0.9917,
+  "evaluasi": "GroupKFold 5-fold per buah; hyperparameter tuning inner CV",
+  "fe": "akg+share",
+  "konfigurasi": {
+    "min_samples_leaf": "3",
+    "class_weight": "balanced"
+  },
+  "versi_konfigurasi": "bawaan",
+  "class_weight": "balanced",
+  "akg_ref": {
+    "C": 90.0,
+    "A": 650.0,
+    "K": 65.0,
+    "E": 15.0,
+    "B6": 1.3,
+    "B9": 400.0
+  },
+  "akg_sumber": "Acuan dipilih agar cocok dengan kolom vitamin_dominan dataset; nilainya tampak mengikuti AKG orang dewasa tetapi BELUM diverifikasi ke Permenkes 28/2019 / TKPI dan kelompok usianya belum ditentukan tim.",
+  "ambang_sumber_pct": 10.0,
+  "sha256": {
+    "model_buah.pkl": "f1b3104731652f306a5afbfd87f3b332b9851a9e1adbfcc045daff697057c609",
+    "profil_buah.csv": "aa195573c86af3c52b5769d25aacd9d17c8c06750482b72f516a1a6ed1661216"
+  },
+  "catatan": "Kandungan gizi dan harga berasal dari dataset DUMMY (sintetis) dan belum diverifikasi. Harga adalah HARGA REFERENSI DATASET, bukan harga toko."
+}

@@ -1,0 +1,19 @@
+{
+  "name": "griya-buah-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.22.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "joi": "^18.3.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
