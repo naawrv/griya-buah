@@ -86,18 +86,19 @@ def aman(teks, hasil=None):
     return all(any(abs(x - a) <= max(0.51, 0.001 * a) for a in izin) for x in _angka_dalam(t))
 
 
-def _panggil_gemini(prompt, api_key, model="gemini-2.5-flash"):
+def _panggil_gemini(prompt, api_key, model="gemini-3.5-flash-lite"):
     """Panggil Gemini. Mengembalikan None jika gagal (jaringan, kuota, key salah, SDK tidak ada).
     CATATAN: butuh API key + internet dan HARUS diuji sendiri; nama model bisa berubah."""
     try:
         from google import genai
         client = genai.Client(api_key=api_key)
         return client.models.generate_content(model=model, contents=prompt).text
-    except Exception:
+    except Exception as e:
+        print("[GEMINI] panggilan gagal:", repr(e))
         return None
 
 
-def jelaskan(hasil, api_key=None, model="gemini-2.5-flash", pemanggil=_panggil_gemini):
+def jelaskan(hasil, api_key=None, model="gemini-3.5-flash-lite", pemanggil=_panggil_gemini):
     """Kembalikan {'sumber': 'gemini'|'template', 'teks': ...}. Tidak pernah melempar error ke pengguna."""
     if not hasil.get("rekomendasi"):
         return {"sumber": "template", "teks": hasil.get("pesan", "")}
@@ -109,4 +110,5 @@ def jelaskan(hasil, api_key=None, model="gemini-2.5-flash", pemanggil=_panggil_g
             teks = None
         if aman(teks, hasil):
             return {"sumber": "gemini", "teks": teks.strip()}
+        print("[GEMINI] ditolak validasi:\n", teks)  
     return {"sumber": "template", "teks": penjelasan_template(hasil)}
