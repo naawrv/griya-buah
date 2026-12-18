@@ -14,7 +14,7 @@ from concurrent.futures import ThreadPoolExecutor, TimeoutError as _Timeout
 import penjelasan_gemini as PG
 import rekomendasi_buah as RB
 
-MODEL = "gemini-2.5-flash"
+MODEL = "gemini-3.5-flash-lite"
 BATAS_DETIK = 10          # lebih lama dari ini -> anggap Gemini gagal
 ISTIRAHAT_DETIK = 60      # setelah gagal, Gemini tidak dipanggil dulu selama ini (hemat kuota)
 MAKS_PESAN = 500
