@@ -15,8 +15,11 @@
 
 ## 3. Data dan sumber
 - `dataset_buah_rekomendasi.csv` (tim Data Science): 6.000 baris = 60 buah × 100 variasi; **data dummy sepenuhnya**.
-- **Cara pembuatan data dan sumber nilai gizi: [ISI TIM DS]** (wajib: S&K meminta data dummy dilabeli, dijelaskan cara pembuatan dan keterbatasannya).
-- `vitamin_dominan` adalah turunan kolom vitamin: sama dengan vitamin ber-%AKG tertinggi pada 99.2% baris (50 baris tidak cocok diaudit di Cell 4b, hampir seri). Acuan AKG: {'C': 90.0, 'A': 650.0, 'K': 65.0, 'E': 15.0, 'B6': 1.3, 'B9': 400.0}. Acuan dipilih agar cocok dengan kolom vitamin_dominan dataset; nilainya tampak mengikuti AKG orang dewasa tetapi BELUM diverifikasi ke Permenkes 28/2019 / TKPI dan kelompok usianya belum ditentukan tim.
+- **Cara pembuatan data:** Satu baris dasar per buah (60 buah, nilai gizi per 100 g) diperbanyak menjadi 100 variasi per buah lewat simulasi nilai gizi dan label kematangan (`mentah`/`matang`/`lewat_matang`). Baris dasar dibuang setelah penggabungan, sehingga tersisa 6.000 baris.
+- **Harga:** `harga_per_kg_idr` dibangkitkan acak per baris menurut kelompok buah (rentang Rp15.000–90.000/kg), bukan harga pasar. Data harga eksternal (`ProductPriceIndex`, USD) sempat dimuat tetapi tidak terpakai karena nama buah tidak cocok saat penggabungan.
+- **Dampak:** Karena seluruh nilai akhir bersifat simulasi dan sebagian sumber awal tidak terdokumentasi lengkap, hasil model hanya valid sebagai **demo**. Detail keterbatasan ada di `docs/laporan-model.md`.
+- **Fitur:** Kandungan gizi, 6 vitamin, mineral, indeks glikemik, rasa, dan kematangan. Target: `vitamin_dominan`. Harga hanya dipakai untuk filter, bukan sebagai fitur model.
+- `vitamin_dominan` adalah turunan kolom vitamin (sama dengan vitamin ber-%AKG tertinggi pada 99,2% baris).
 - Kamus data singkat:
 
 | Kolom | Peran | Status data |
