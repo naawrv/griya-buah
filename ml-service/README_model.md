@@ -9,7 +9,7 @@
 
 ## 2. Cara kerja sistem
 - **Rekomendasi = aturan transparan:** buah diurutkan menurut **%AKG vitamin pilihan** (per 100 g), hanya yang ≥ 10% AKG ditampilkan (Ambang minimal 10% AKG per 100 g adalah ASUMSI tim, bukan standar klaim label gizi resmi.), lalu harga referensi termurah; bila kosong, disarankan vitamin lain yang punya hasil.
-- **Model ML (Gen AI):** pengklasifikasi vitamin dominan dari profil gizi, dilayani lewat REST API (rute menyusul bersama tim Full-Stack). Karena targetnya turunan kolom vitamin, model tidak melampaui aturan; perannya dijelaskan di bagian 5-6.
+- **Model ML (Gen AI):** pengklasifikasi vitamin dominan dari profil gizi, dilayani lewat REST API (endpoint /api/v1/prediksi-vitamin dan /api/v1/vitamin-dominan). Karena targetnya turunan kolom vitamin, model tidak melampaui aturan; perannya dijelaskan di bagian 5-6.
 - **Alternatif lebih murah:** cosine similarity pada profil gizi; hemat ≥ 5% dan kemiripan ≥ 0,3. Cosine dipilih karena skalanya 0-1 (ambang mudah dijelaskan); perbandingan dengan Euclidean memakai metrik kesamaan rasa yang lemah, jadi tidak dipakai untuk menentukan metode.
 - **Penjelasan:** Gemini (opsional, di server) memparafrase hasil dan keluarannya divalidasi (nama buah, angka, klaim kesehatan); jika gagal dipakai template.
 
@@ -106,13 +106,13 @@ Konfigurasi *disetel* hanya dipakai bila peningkatan F1 macro > 0,01 dan CI 95% 
 3. Hanya 60 buah; kelas vitamin langka (A, B9, E) hanya 1-2 buah sehingga skor per kelas tidak stabil; CI lebar.
 4. Harga referensi dummy hampir seragam; filter harga dan penghematan alternatif belum bermakna.
 5. Ambang 10% AKG adalah asumsi tim; acuan AKG belum diverifikasi (Permenkes 28/2019 / TKPI, kelompok usia belum ditentukan).
-6. Gemini belum diuji dengan API sungguhan; REST API untuk model (prediksi vitamin) belum dibuat.
+6. Gemini sudah diuji dengan API key asli dan berhasil; bila gagal atau kuota habis, penjelasan otomatis memakai template. REST API untuk model tersedia di /api/v1/prediksi-vitamin dan /api/v1/vitamin-dominan.
 7. Pemilihan set fitur (Cell 7) dan class_weight (Cell 8) memakai hasil CV eksploratif yang sama; keduanya belum nested. Evaluasi berulang menguji sensitivitas pembagian buah, tetapi tidak menghapus seluruh bias seleksi.
 8. Belum ada validasi oleh pengguna/UMKM; hasil adalah prototype untuk demonstrasi.
 
 ## 8. Menjalankan training
 ```
 pip install scikit-learn pandas numpy joblib matplotlib
-# Tahap API/HTTP dikerjakan setelah kontrak route disepakati dengan tim Full-Stack
+# API dijalankan lewat ml-service/main.py (lihat PANDUAN.md)
 ```
 API key Gemini: environment variable `GEMINI_API_KEY` di server (jangan ditulis di kode/README).
