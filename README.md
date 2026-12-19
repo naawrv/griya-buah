@@ -1,6 +1,7 @@
 # Griya Buah — Sistem Rekomendasi Buah
 
 Capstone Asah 2026 · Tim **A26-CS101** · UMKM **Griya Buah** (toko buah segar & parcel, Griya Bintara Indah, Bekasi)
+
 Website: https://griya-buah-web.onrender.com
 
 Pelanggan Griya Buah sering bertanya, "Buah apa yang tinggi vitamin X dengan harga segini?", lalu penjual harus membalas satu per satu di WhatsApp. Website ini menjawab pertanyaan itu secara otomatis.
@@ -91,8 +92,10 @@ Bila tim AI memperbarui modelnya, cukup timpa file-file di atas (nama fungsi tet
 ## Data
 Penjelasan dataset, sumber, dan cara pembuatannya ada di data/README.md. Analisis dan temuan tim Data Science ada di notebook/analisis_data.ipynb.
 
-- Cara pembuatan dataset dummy dan sumber nilai gizinya (lihat catatan di `ml-service/README_model.md`).
-- Ringkasan temuan dari notebook.
+
+## Teknologi dan sumber
+
+Gemini API (Google AI Studio) · scikit-learn · pandas · FastAPI · Express · Joi · Vite · Bootstrap 5 · Axios · dataset dari data/README.md
 
 ## Cara menjalankan & deploy
 
