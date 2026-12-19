@@ -1,6 +1,7 @@
 # Griya Buah — Sistem Rekomendasi Buah
 
 Capstone Asah 2026 · Tim **A26-CS101** · UMKM **Griya Buah** (toko buah segar & parcel, Griya Bintara Indah, Bekasi)
+Website: https://griya-buah-web.onrender.com
 
 Pelanggan Griya Buah sering bertanya, "Buah apa yang tinggi vitamin X dengan harga segini?", lalu penjual harus membalas satu per satu di WhatsApp. Website ini menjawab pertanyaan itu secara otomatis.
 
@@ -19,12 +20,14 @@ Pelanggan Griya Buah sering bertanya, "Buah apa yang tinggi vitamin X dengan har
 
 ```
 griya-buah/
-├─ data/          dataset_buah_rekomendasi (1).csv + harga_toko.xlsx (daftar harga toko)
-├─ notebook/      analisis_data.ipynb   (Data Science — diisi tim DS)
-├─ ml-service/    Python + FastAPI      (main.py · ai.py · data.py + kode tim AI: rekomendasi_buah.py · penjelasan_gemini.py · chat.py · model/)
+├─ data/          dataset_buah_rekomendasi (1).csv · harga_toko.xlsx (daftar harga toko) · insight_ds.json (temuan DS untuk Beranda) · ringkasan_buah.csv (profil per buah) · README.md (penjelasan dataset)
+├─ notebook/      analisis_data.ipynb (analisis DS) · dokumentasi_data.ipynb (pembuatan dataset)
+├─ ml-service/    Python + FastAPI      (main.py · ai.py · data.py + kode tim AI: rekomendasi_buah.py · penjelasan_gemini.py · chat.py · model/ · hasil_evaluasi/ · README_model.md)
 ├─ backend/       Node.js + Express     (server.js — REST API /api/v1 · schema.js — validasi Joi)
 ├─ frontend/      Vite + Bootstrap 5 + Axios (6 halaman + chatbot pop-up)
-└─ docs/          KONTRAK_API.md (format request & respons yang disepakati tim)
+├─ docs/          KONTRAK_API.md (format request & respons API)
+├─ README.md
+└─ PANDUAN.md     (cara menjalankan dan deploy)
 ```
 
 Alur: **Browser → (Axios) → Express `/api/v1` → (Axios) → FastAPI `/api/v1` → dataset / model / Gemini**
@@ -85,7 +88,8 @@ Acuan harian (dari `rekomendasi_buah.py`): C 90 mg, A 650 mcg, K 65 mcg, E 15 mg
 
 Bila tim AI memperbarui modelnya, cukup timpa file-file di atas (nama fungsi tetap sama), lalu nyalakan ulang ml-service.
 
-## Yang masih perlu ditambahkan ke README oleh Tim DS
+## Data
+Penjelasan dataset, sumber, dan cara pembuatannya ada di data/README.md. Analisis dan temuan tim Data Science ada di notebook/analisis_data.ipynb.
 
 - Cara pembuatan dataset dummy dan sumber nilai gizinya (lihat catatan di `ml-service/README_model.md`).
 - Ringkasan temuan dari notebook.
