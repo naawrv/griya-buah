@@ -17,7 +17,7 @@
 - `dataset_buah_rekomendasi.csv` (tim Data Science): 6.000 baris = 60 buah × 100 variasi; **data dummy sepenuhnya**.
 - **Cara pembuatan data:** Satu baris dasar per buah (60 buah, nilai gizi per 100 g) diperbanyak menjadi 100 variasi per buah lewat simulasi nilai gizi dan label kematangan (`mentah`/`matang`/`lewat_matang`). Baris dasar dibuang setelah penggabungan, sehingga tersisa 6.000 baris.
 - **Harga:** `harga_per_kg_idr` dibangkitkan acak per baris menurut kelompok buah (rentang Rp15.000–90.000/kg), bukan harga pasar. Data harga eksternal (`ProductPriceIndex`, USD) sempat dimuat tetapi tidak terpakai karena nama buah tidak cocok saat penggabungan.
-- **Dampak:** Karena seluruh nilai akhir bersifat simulasi dan sebagian sumber awal tidak terdokumentasi lengkap, hasil model hanya valid sebagai **demo**. Detail keterbatasan ada di `docs/laporan-model.md`.
+- **Dampak:** Karena seluruh nilai akhir bersifat simulasi dan sebagian sumber awal tidak terdokumentasi lengkap, hasil model hanya valid sebagai **demo**. Detail keterbatasan ada di bagian 7.
 - **Fitur:** Kandungan gizi, 6 vitamin, mineral, indeks glikemik, rasa, dan kematangan. Target: `vitamin_dominan`. Harga hanya dipakai untuk filter, bukan sebagai fitur model.
 - `vitamin_dominan` adalah turunan kolom vitamin (sama dengan vitamin ber-%AKG tertinggi pada 99,2% baris).
 - Kamus data singkat:
