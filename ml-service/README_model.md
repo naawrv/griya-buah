@@ -1,6 +1,6 @@
 # Griya Buah — Sistem Rekomendasi Buah berdasarkan Vitamin dan Harga
 
-> **Status data:** dataset adalah **data dummy (sintetis) sepenuhnya, bukan data operasional UMKM** (konfirmasi tim Data Science). Harga di dataset adalah harga referensi dummy, bukan harga toko. Hasil di bawah hanya mengukur kemampuan pada dataset ini, **bukan kualitas rekomendasi di dunia nyata**.
+> **Status data:** dataset adalah **data dummy (sintetis) sepenuhnya, bukan data operasional UMKM** (konfirmasi tim Data Science). Harga di dataset adalah harga referensi dummy; website memakai daftar harga toko (data/harga_toko.xlsx) dengan sedikit modifikasi untuk buah yang dijual Griya Buah. Hasil di bawah hanya mengukur kemampuan pada dataset ini, **bukan kualitas rekomendasi di dunia nyata**.
 
 ## 1. Masalah, pengguna, dan penanganan sebelum ada solusi
 - **Masalah:** pelanggan sering menanyakan buah yang tinggi vitamin tertentu pada harga yang sesuai; penjual (satu orang) harus menjawab satu per satu lewat WhatsApp.
