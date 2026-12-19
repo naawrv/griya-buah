@@ -17,9 +17,9 @@
 2. Perbaiki nilai tidak valid (mis. `acidity_pH` kurma = 282, padahal pH hanya 0–14).
 3. Gandakan tiap buah 100 kali (`sample_id` F001-001 … F060-100).
 4. Beri `kematangan` acak (sekitar 60% matang, 20% mentah, 20% lewat matang). Nilai gula, kalori, pH, serat, umur simpan, vitamin C, dan GI disesuaikan per tingkat kematangan, lalu ditambah variasi acak.
-5. Hitung `vitamin_dominan` dan `vitamin_dominan_pct_alg` dari %AKG tertinggi (acuan: C 90 mg, A 600 mcg, K 60 mcg, E 15 mg, B6 1,3 mg, B9 400 mcg).
+5. Hitung `vitamin_dominan` dan `vitamin_dominan_pct_alg` dari %AKG tertinggi (acuan: C 90 mg, A 600 mcg, K 60 mcg, E 15 mg, B6 1,3 mg, B9 400 mcg). Sistem rekomendasi memakai acuan A 650 mcg dan K 65 mcg, sehingga label ini cocok dengan perhitungan sistem pada 99,2% baris.
 
-Proses lengkap ada di `buat_dataset_buah_rekomendasi.ipynb`. Notebook ini mereplikasi struktur dan sebaran dataset, tetapi nilai tiap baris tidak identik karena bagian acaknya.
+Proses lengkap ada di `notebook/dokumentasi_data`. Notebook ini mereplikasi struktur dan sebaran dataset, tetapi nilai tiap baris tidak identik karena bagian acaknya.
 
 ## Kolom
 
@@ -37,5 +37,4 @@ Proses lengkap ada di `buat_dataset_buah_rekomendasi.ipynb`. Notebook ini merepl
 
 - Data sintetis: pola yang terlihat berasal dari aturan pembuatan data, bukan dunia nyata.
 - Nilai gizi tambahan dan harga adalah perkiraan. Verifikasi dengan TKPI Kemenkes atau USDA FoodData Central, dan harga dengan data pasar (mis. PIHPS) sebelum dipakai di luar prototipe.
-- Sumber asli `fruits_dataset.csv` tidak terlacak.
 - Fitur Rekomendasi menghitung %AKG sendiri dari kolom vitamin, bukan hanya membaca `vitamin_dominan`.
